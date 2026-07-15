@@ -1,0 +1,201 @@
+# 🚀 FastAPI CRUD API
+
+A simple RESTful API built with **FastAPI** that performs complete CRUD (Create, Read, Update, Delete) operations. The project uses **PostgreSQL** as the database and **SQLAlchemy ORM** for database interactions.
+
+---
+
+## 📌 Features
+
+- ✅ Create new records
+- ✅ Read all records
+- ✅ Read a single record by ID
+- ✅ Update existing records
+- ✅ Delete records
+- ✅ PostgreSQL database integration
+- ✅ SQLAlchemy ORM
+- ✅ Pydantic data validation
+- ✅ Interactive Swagger API documentation
+- ✅ Fast and lightweight API
+
+---
+
+## 🛠️ Technologies Used
+
+- Python 3.x
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Pydantic
+- Uvicorn
+
+---
+
+## 📂 Project Structure
+
+```
+FastAPI-CRUD/
+│
+├── app/
+│   ├── main.py
+│   ├── database.py
+│   ├── models.py
+│   ├── schemas.py
+│   ├── crud.py
+│   ├── routers/
+│   │   └── users.py
+│   └── config.py
+│
+├── requirements.txt
+├── README.md
+└── .env
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/hasnain670-web/Fastapi-CRUD.git
+```
+
+### 2. Move into the project
+
+```bash
+cd fastapi-crud
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the virtual environment
+
+#### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+#### Linux / macOS
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 🗄️ Configure Database
+
+Create a `.env` file and add your PostgreSQL database URL.
+
+```env
+DATABASE_URL=postgresql://username:password@localhost:5432/database_name
+```
+
+---
+
+## ▶️ Run the Application
+
+```bash
+uvicorn app.main:app --reload
+```
+
+Server will start at:
+
+```
+http://127.0.0.1:8000
+```
+
+---
+
+## 📖 API Documentation
+
+Swagger UI
+
+```
+http://127.0.0.1:8000/docs
+```
+
+ReDoc
+
+```
+http://127.0.0.1:8000/redoc
+```
+
+---
+
+## 📌 CRUD Endpoints
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| POST | `/products/` | Create a new products |
+| GET | `/products/` | Get all productss |
+| GET | `/productss/{id}` | Get products by ID |
+| PUT | `/productss/{id}` | Update products |
+| DELETE | `/productss/{id}` | Delete products |
+
+> Replace `users` with your router name if it is different.
+
+---
+
+## 🧪 Example JSON
+
+### Create User
+
+```json
+{
+    "name": "John Doe",
+    "email": "john@example.com",
+    "age": 22
+}
+```
+
+---
+
+## 📷 API Testing
+
+You can test the API using:
+
+- Swagger UI
+- Postman
+- Insomnia
+
+---
+
+## 📈 Future Improvements
+
+- JWT Authentication
+- Password Hashing
+- User Login & Registration
+- Pagination
+- Search & Filtering
+- Docker Support
+- Unit Testing
+- Deployment
+
+---
+
+## 👨‍💻 Author
+
+**Muhammad Hasnain**
+
+- GitHub: https://github.com/hasnain670-web/
+- LinkedIn: https://www.linkedin.com/in/muhammad-hasnain-71743a377
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+⭐ If you found this project helpful, consider giving it a star!
